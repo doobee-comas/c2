@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Simple Memo</title>
+    <meta name="description" content="A beautiful and simple memo taking application.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Memos</h1>
+        </header>
+        
+        <div class="input-section glass-panel">
+            <textarea id="memoInput" placeholder="What's on your mind?"></textarea>
+            <button id="addMemoBtn">Add Memo</button>
+        </div>
+
+        <div class="memos-grid" id="memosGrid">
+            <!-- Memos will be rendered here -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
